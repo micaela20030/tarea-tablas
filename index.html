@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tabla de clacificaciones</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        color: rgb(255, 255, 255);
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        background-color: rgb(4, 0, 250);
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <table border="1px">
+        <!-- Titulo de la Tabla -->
+        <caption>
+          Resultados de la gincana deportiva intercolegial 2026
+          <img src="./assets/fondo.png" alt="" width="250px" />
+        </caption>
+
+        
+        <!-- Cabecera o Encabezado de la tabla -->
+        <thead>
+          <tr>
+            <th rowspan="2">colegio</th>
+            <th colspan="3">juegos</th>
+            <th rowspan="2">Puntaje Total</th>
+          </tr>
+          <tr>
+            <th>Carrera de sacos</th>
+            <th>Tira y afloja</th>
+            <th>Relevos</th>
+          </tr>
+        </thead>
+
+        <!-- Cuerpo Principal de la Tabla -->
+        <tbody style="text-align: center">
+          <tr>
+            <td style="text-align: left">Colegio San Martín</td>
+            <td>20</td>
+            <td>15</td>
+            <td>25</td>
+            <td>60</td>
+          </tr>
+          <tr>
+            <td style="text-align: left">Colegio Santa Rosa</td>
+            <td>25</td>
+            <td>20</td>
+            <td>15</td>
+            <td>60</td>
+          </tr>
+          <tr>
+            <td style="text-align: left">Colegio José Carlos</td>
+            <td>15</td>
+            <td>25</td>
+            <td>20</td>
+            <td>60</td>
+          </tr>
+        </tbody>
+
+        <!-- Pie de la Tabla -->
+        <tfoot>
+          <tr>
+            <td colspan="4">Colegio ganador de la gincana:</td>
+            <td>Empate general</td>
+          </tr>
+        </tfoot>
+      </table>
+    </main>
+  </body>
+</html>
